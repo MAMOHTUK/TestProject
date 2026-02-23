@@ -3,5 +3,9 @@
 using namespace std;
 
 int main(){
-    cout << "Привет ГитХаб!";
+    int a = 0;
+    cout << "Привет ГитХаб!\n";
+    cout << "Славик лох";
+
+    a = 1;
 }
