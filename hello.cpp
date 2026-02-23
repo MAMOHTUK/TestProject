@@ -3,5 +3,14 @@
 using namespace std;
 
 int main(){
-    cout << "Привет ГитХаб!";
+    int a = 0;
+    cout << "Привет ГитХаб!\n";
+    cout << "Славик лох\n";
+    cout << "Это новая ветка!\n";
+    
+
+
+
+
+    a = 43;
 }
